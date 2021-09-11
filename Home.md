@@ -1,1 +1,1 @@
-Welcome to the OmegaRPGFramework wiki!
+**Omega Game Framework** is a free plugin for Unreal Engine that aims to streamline the process of creating systems, mechanics, and data for your game.
