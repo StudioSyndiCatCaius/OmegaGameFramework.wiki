@@ -5,7 +5,7 @@
 **Gameplay**
 
 * [Gameplay Systems](https://github.com/StudioSyndiCatCaius/OmegaRPGFramework/wiki/Gameplay-Systems)
-* [Game Preferences](https://github.com/StudioSyndiCatCaius/OmegaRPGFramework/wiki/Gameplay-Systems)
+* [Game Preferences](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/wiki/Game-Preferences)
 
 **Combat**
 
