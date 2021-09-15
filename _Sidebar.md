@@ -9,7 +9,7 @@
 **Combat**
 
 * [Combatant Component]()
-* [Attributes]()
+* [Attributes](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/wiki/Attributes)
 * [Abilities]()
 * [Effects]()
 
