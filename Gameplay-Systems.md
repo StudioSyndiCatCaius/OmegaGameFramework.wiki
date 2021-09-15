@@ -1,1 +1,2 @@
+![](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/blob/4.26/OmegaGameFramework/Resources/Icons/OmegaGameplaySystem.png) 
 A Gameplay System is an actor class that is designed to contain functions and data for any system or mechanic in your game. Game systems are singleton, so only one instance of a system can be active at a time.
