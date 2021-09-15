@@ -11,7 +11,7 @@
 
 * [Combatant Component]()
 * [Attributes](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/wiki/Attributes)
-* [Abilities](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/wiki/Game-Preferences)
+* [Abilities](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/wiki/Abilities)
 * [Effects](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/wiki/Effects)
 
 **Player**
