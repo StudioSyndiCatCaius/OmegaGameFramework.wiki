@@ -6,3 +6,6 @@
 * Omega Save Subsystem (Game Instance)
 * Omega Gameplay Subsystem (World)
 * Omega Player Subsystem (Local PLayer)
+
+**NOTE:**
+With permission from the creator, Omega Game Framework natively implements Piperift's [Actions Extension](https://github.com/PipeRift/ActionsExtension) plguin.
