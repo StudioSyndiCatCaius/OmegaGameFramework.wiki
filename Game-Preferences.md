@@ -6,4 +6,7 @@
 ### Types
 * Bool
 * Float
-* String (Not Yet Implemented)
+* String
+* Tag
+
+![](https://static.wixstatic.com/media/6ed0a7_244a84e7234c4c6bbe7db7beffb0a111~mv2.png)
