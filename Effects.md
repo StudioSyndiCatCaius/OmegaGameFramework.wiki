@@ -1,2 +1,0 @@
-![](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/blob/4.26/OmegaGameFramework/Resources/Icons/OmegaGameplayEffect.png)
-**Effects** are actors that can be created and triggered by a combatant to apply custom effects to a target.
