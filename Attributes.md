@@ -1,2 +1,0 @@
-![](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/blob/4.26/OmegaGameFramework/Resources/Icons/OmegaAttribute.png) 
-**Attributes** are data assets that contain gameplay stats for a combatant. (E.G. Health, Mana, Strength, Armor, etc.)
