@@ -11,3 +11,5 @@
 With permission from the creator, Omega Game Framework natively implements Piperift's [Actions Extension](https://github.com/PipeRift/ActionsExtension) plguin.
 
 # Getting Started
+Project settings.
+![](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/blob/main/docs/images/ProjectSettings.PNG)
