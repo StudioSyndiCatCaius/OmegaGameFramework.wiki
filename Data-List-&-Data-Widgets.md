@@ -4,7 +4,7 @@ Start by creating a new Data Widget from the blueprint menu, and fill it out lik
 
 In order for Data Widget's to display any data, they must reference a source asset that implements DataInterface_General.
 
-One you have don this, the widget will automatically fill any bound child widgets with the relevant data from the source asset once it is set.
+Once you have done this, the widget will automatically fill any bound child widgets with the relevant data from the source asset once it is set.
 
 
 Data Widgets can have a state of being hovered and highlighted.
