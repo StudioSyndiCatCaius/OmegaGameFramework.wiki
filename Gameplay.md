@@ -1,25 +1,17 @@
 # Gameplay Systems
 ![](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/blob/4.26/OmegaGameFramework/Resources/Icons/OmegaGameplaySystem.png) 
 
-**A Gameplay System** is an actor class that is designed to contain functions and data for any system or mechanic in your game. These are useful for breaking up various game systems to avoid bunching everything into class, like Game Mode AND to allow certain features to be modularly loaded and unloaded. Game systems are singleton, so only one instance of a system can be active at a time.
+Gameplay systems are singleton actors for managing game mechanics and systems in a modular fashion.Search for gameplay systems under blueprint classes and create a new one. 
 
 ![](https://static.wixstatic.com/media/6ed0a7_0d9fe9fcf6c84edbbf3873dc98880d7c~mv2.png)
 
-# Combatant Component
+To activate a gameplay system, get the Omega Gameplay Subsystem, and call the Activate Gameplay System. As long as there is not already an instance running, it will successfully activate.
 
-# Attributes
-![](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/blob/4.26/OmegaGameFramework/Resources/Icons/OmegaAttribute.png)
+If you want to have certain systems activate automatically when a new level is opened, you need to derive your main game mode from OmegaGameMode or an OmegaGameplayModule. Then, simply add your system to the Auto Gameplay Systems.
+GameMode Activation
+GameplayModule Activation
+To shutdown a gameplay system, you can either call Shutdown locally, or you can shut down a system by class from the Omega Gameplay Subsystem.
 
-**Attributes** are data assets that contain gameplay stats for a combatant. (E.G. Health, Mana, Strength, Armor, etc.)
-
-# Abilities
-![](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/blob/4.26/OmegaGameFramework/Resources/Icons/OmegaAbility.png)
-
-Abilities are any actions that can be executed by a combatant. (Attack, jump, skills, etc). They are based on UE4's Gameplay Ability System. but heavily streamlined for easier use. 
-
-![](https://static.wixstatic.com/media/6ed0a7_bbf3d2d4b0014854b4326b2cb3cd9393~mv2.png)
-
-# Effects
-![](https://github.com/StudioSyndiCatCaius/OmegaGameFramework/blob/4.26/OmegaGameFramework/Resources/Icons/OmegaGameplayEffect.png)
-
-**Effects** are actors that can be created and triggered by a combatant to apply custom effects to a target.
+Properties
+Added Player Widgets: HUD Layer Widgets that will be added to the screens of all Local Players that this system has access to.
+Added Mapping Context: Adds the following mapping contexts to all active Players.
